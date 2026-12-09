@@ -1,0 +1,6 @@
+cd topscore
+cd backend
+npx ts-node server.ts
+cd topscore
+npm run dev
+683dbd27082dd649b15869ffb1f5e386
